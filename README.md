@@ -20,7 +20,23 @@ A desktop application for analysing film reviews, developed as an academic proje
 
 ## Project Structure
 
-The source project is organised around Java classes for the application model, data access, business logic and presentation. Generated build files and IDE-specific settings are excluded from the repository.
+```text
+java-review-analysis/
+├── src/pt/ipluso/saed/
+│   ├── controller/
+│   ├── exceptions/
+│   ├── interfaces/
+│   ├── main/
+│   ├── model/
+│   ├── repository/
+│   ├── service/
+│   ├── utils/
+│   └── view/
+├── pom.xml
+├── .gitignore
+├── technical-report-pt-PT.docx
+└── README.md
+```
 
 ## Skills Demonstrated
 
