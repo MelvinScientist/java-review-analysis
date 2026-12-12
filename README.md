@@ -34,7 +34,8 @@ java-review-analysis/
 │   └── view/
 ├── pom.xml
 ├── .gitignore
-├── technical-report-pt-PT.docx
+├── reports
+│   ├── technical-report-pt-PT.docx
 └── README.md
 ```
 
