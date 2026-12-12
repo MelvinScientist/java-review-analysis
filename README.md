@@ -142,6 +142,6 @@ Academic Project
 
 ### Film Review Analysis System
 
-*Transforming film reviews into meaningful analytical insights.*
+*🔴 Transforming film reviews into meaningful analytical insights.*
 
 </div>
